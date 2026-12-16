@@ -26,11 +26,16 @@ h2{color:#d4af37;text-align:center;font-size:clamp(26px,4vw,36px);margin-bottom:
 .services{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .services li{background:#151518;border:1px solid #3a2f14;border-top:4px solid #d4af37;border-radius:12px;padding:24px 20px;font-size:17px}
 .services strong{display:block;color:#d4af37;margin-bottom:8px;font-size:18px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:8px}
+.gallery figure{background:#151518;border:1px solid #3a2f14;border-radius:12px;overflow:hidden}
+.gallery img{width:100%;height:220px;object-fit:cover;display:block}
+.gallery figcaption{padding:12px;color:#d4af37;font-weight:bold;text-align:center}
+.frota{margin-top:48px}
 .fleet{text-align:center;margin-top:44px;background:#151518;border:1px solid #3a2f14;border-radius:12px;padding:32px 20px}
 .fleet p{font-size:18px}
 .cta{text-align:center;margin-top:40px}
 footer{border-top:1px solid #3a2f14;padding:28px 20px;text-align:center;color:#b8b0a0;font-size:14px}
-@media(max-width:600px){.hero{padding:52px 16px 44px}.btn-whats{width:100%;max-width:340px}}
+@media(max-width:600px){.hero{padding:52px 16px 44px}.btn-whats{width:100%;max-width:340px}.gallery img{height:180px}}
 </style>
 </head>
 <body>
@@ -51,6 +56,15 @@ footer{border-top:1px solid #3a2f14;padding:28px 20px;text-align:center;color:#b
 <li><strong>Equipe de motoristas</strong>Equipe de motoristas profissionais, uniformizados e experientes.</li>
 <li><strong>Frota premium</strong>SW4 2021 e Corolla 2023 — veículos confortáveis, seguros e sempre revisados.</li>
 </ul>
+<section class="frota">
+<h2>Nossa frota</h2>
+<div class="gallery">
+<figure><img src="van-preta-1.jpg" alt="Van executiva preta"><figcaption>Van executiva preta</figcaption></figure>
+<figure><img src="van-preta-2.jpg" alt="Van executiva preta"><figcaption>Van executiva preta</figcaption></figure>
+<figure><img src="van-branca-1.jpg" alt="Van executiva branca"><figcaption>Van executiva branca</figcaption></figure>
+<figure><img src="van-branca-2.jpg" alt="Van executiva branca"><figcaption>Van executiva branca</figcaption></figure>
+</div>
+</section>
 <div class="fleet">
 <p><strong style="color:#d4af37">Nossa frota:</strong> SW4 2021 e Corolla 2023</p>
 <p>Atendimento em Campo Grande - MS e região, com agendamento pelo WhatsApp.</p>
